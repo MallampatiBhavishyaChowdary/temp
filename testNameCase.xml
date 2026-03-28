@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<properties>
+
+    <!-- =============================== -->
+    <!-- CarsComponent Tests -->
+    <!-- =============================== -->
+
+    <property name="carsFormInvalid"
+        value="CarsComponent Form validation should mark the form as invalid if rental start and end dates are empty"/>
+
+    <property name="carsFormValid"
+        value="CarsComponent Form validation should mark the form as valid if rental start and end dates are provided"/>
+
+
+    <!-- =============================== -->
+    <!-- CategoryComponent Tests -->
+    <!-- =============================== -->
+
+    <property name="categoryFormInvalid"
+        value="CategoryComponent Form validation should mark the form as invalid if required fields are empty"/>
+
+    <property name="categoryFormValid"
+        value="CategoryComponent Form validation should mark the form as valid if all required fields are filled"/>
+
+
+    <!-- =============================== -->
+    <!-- GetBookingsComponent Tests -->
+    <!-- =============================== -->
+
+    <property name="bookingFormInvalid"
+        value="GetBookingsComponent Form validation should mark the form as invalid if required fields are empty"/>
+
+    <property name="bookingFormValid"
+        value="GetBookingsComponent Form validation should mark the form as valid if all required fields are filled"/>
+
+
+    <!-- =============================== -->
+    <!-- LoginComponent Tests -->
+    <!-- =============================== -->
+
+    <property name="loginInvalidAll"
+        value="LoginComponent Form validation should have invalid form if username and password are empty"/>
+
+    <property name="loginInvalidPartial"
+        value="LoginComponent Form validation should have invalid form if username or password is empty"/>
+
+    <property name="loginValid"
+        value="LoginComponent Form validation should have valid form if username and password are provided"/>
+
+
+    <!-- =============================== -->
+    <!-- RegistrationComponent Tests -->
+    <!-- =============================== -->
+
+    <property name="registrationInvalidEmpty"
+        value="RegistrationComponent Form validation should have invalid form if any field is empty"/>
+
+    <property name="registrationInvalidEmail"
+        value="RegistrationComponent Form validation should have invalid form if email is invalid"/>
+
+    <property name="registrationValid"
+        value="RegistrationComponent Form validation should have valid form if all fields are filled correctly"/>
+
+
+    <!-- =============================== -->
+    <!-- HttpService Tests -->
+    <!-- =============================== -->
+
+    <property name="httpGetCategories"
+        value="HttpService #getAllCategories should retrieve all categories via GET with Authorization header"/>
+
+    <property name="httpGetBookings"
+        value="HttpService #getBookingByAgent should retrieve bookings via GET with Authorization header"/>
+
+    <property name="httpPaymentReport"
+        value="HttpService #paymentReport should retrieve payment report via GET with Authorization header"/>
+
+    <property name="httpBookingReport"
+        value="HttpService #getBookingReport should retrieve booking report via GET with Authorization header"/>
+
+    <property name="httpGetCars"
+        value="HttpService #getCars should retrieve all available cars via GET with Authorization header"/>
+
+    <property name="httpBookCar"
+        value="HttpService #bookACar should book a car via POST with request body and Authorization header"/>
+
+    <property name="httpBookingPayment"
+        value="HttpService #bookingPayment should process booking payment via POST with Authorization header"/>
+
+    <property name="httpUpdateBookingStatus"
+        value="HttpService #updateBookingStatus should update booking status via PUT with Authorization header"/>
+
+    <property name="httpUpdateCar"
+        value="HttpService #updateCar should update car via PUT with Authorization header"/>
+
+    <property name="httpCreateCar"
+        value="HttpService #createCar should create car via POST with Authorization header"/>
+
+    <property name="httpCreateCategory"
+        value="HttpService #createCategory should create category via POST with Authorization header"/>
+
+    <property name="httpUpdateCategory"
+        value="HttpService #updateCategory should update category via PUT with Authorization header"/>
+
+    <property name="httpLogin"
+        value="HttpService #Login should authenticate user via POST and return token"/>
+
+    <property name="httpRegister"
+        value="HttpService #registerUser should register a user via POST"/>
+
+
+    <!-- =============================== -->
+    <!-- Spring Boot Backend Tests -->
+    <!-- =============================== -->
+
+    <property name="backendRegisterUser"
+        value="Backend should register user and persist user details successfully"/>
+
+    <property name="backendLoginUser"
+        value="Backend should login user and return authentication token"/>
+
+    <property name="backendLoginInvalid"
+        value="Backend should return unauthorized for invalid login credentials"/>
+
+    <property name="backendCreateCategory"
+        value="Backend Admin API should create car category successfully"/>
+
+    <property name="backendGetCategories"
+        value="Backend Admin API should retrieve all car categories"/>
+
+    <property name="backendUpdateCategory"
+        value="Backend Admin API should update car category successfully"/>
+
+    <property name="backendGetBookings"
+        value="Backend Admin API should retrieve all bookings report"/>
+
+    <property name="backendGetPayments"
+        value="Backend Admin API should retrieve all payments report"/>
+
+    <property name="backendAddCar"
+        value="Backend Agent API should add a car successfully"/>
+
+    <property name="backendUpdateCar"
+        value="Backend Agent API should update car details successfully"/>
+
+    <property name="backendUpdateBookingStatus"
+        value="Backend Agent API should update booking status successfully"/>
+
+    <property name="backendCreatePayment"
+        value="Backend Agent API should create payment successfully"/>
+
+    <property name="backendGetAvailableCars"
+        value="Backend Customer API should retrieve available cars"/>
+
+    <property name="backendBookCar"
+        value="Backend Customer API should book a car successfully"/>
+
+    <property name="backendAdminForbidden"
+        value="Backend should restrict administrator APIs for unauthorized roles"/>
+
+    <property name="backendAgentForbidden"
+        value="Backend should restrict agent APIs for unauthorized roles"/>
+
+    <property name="backendCustomerForbidden"
+        value="Backend should restrict customer APIs for unauthorized roles"/>
+
+</properties>

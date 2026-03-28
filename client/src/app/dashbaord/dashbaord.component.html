@@ -1,0 +1,63 @@
+<div class="container mt-4">
+
+  <h2 class="text-center">Dashboard</h2>
+
+  <p class="text-center text-muted">
+    Welcome! Choose an option below.
+  </p>
+
+  <div class="row mt-4">
+
+    <!-- ADMIN OPTIONS -->
+    <ng-container *ngIf="role === 'ADMINISTRATOR'">
+      <div class="col-md-4 mb-3">
+        <div class="card shadow p-3 text-center pointer" (click)="go('/category')">
+          <h5>Manage Categories</h5>
+        </div>
+      </div>
+
+      <div class="col-md-4 mb-3">
+        <div class="card shadow p-3 text-center pointer" (click)="go('/booking-report')">
+          <h5>Booking Report</h5>
+        </div>
+      </div>
+
+      <div class="col-md-4 mb-3">
+        <div class="card shadow p-3 text-center pointer" (click)="go('/payment-report')">
+          <h5>Payment Report</h5>
+        </div>
+      </div>
+    </ng-container>
+
+    <!-- AGENT OPTIONS -->
+    <ng-container *ngIf="role === 'AGENT'">
+      <div class="col-md-4 mb-3">
+        <div class="card shadow p-3 text-center pointer" (click)="go('/add-car')">
+          <h5>Add Car</h5>
+        </div>
+      </div>
+
+      <div class="col-md-4 mb-3">
+        <div class="card shadow p-3 text-center pointer" (click)="go('/cars')">
+          <h5>Car List</h5>
+        </div>
+      </div>
+
+      <div class="col-md-4 mb-3">
+        <div class="card shadow p-3 text-center pointer" (click)="go('/bookings')">
+          <h5>Bookings</h5>
+        </div>
+      </div>
+    </ng-container>
+
+    <!-- CUSTOMER OPTIONS -->
+    <ng-container *ngIf="role === 'CUSTOMER'">
+      <div class="col-md-4 offset-md-4 mb-3">
+        <div class="card shadow p-3 text-center pointer" (click)="go('/cars')">
+          <h5>Available Cars</h5>
+        </div>
+      </div>
+    </ng-container>
+
+  </div>
+</div>

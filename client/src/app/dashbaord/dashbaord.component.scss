@@ -1,0 +1,15 @@
+.card {
+  background: #f8f9fa;
+  cursor: pointer;
+  transition: 0.3s ease-in-out;
+  border-radius: 10px;
+}
+
+.card:hover {
+  background: #e9ecef;
+  transform: scale(1.03);
+}
+
+.pointer {
+  cursor: pointer;
+}

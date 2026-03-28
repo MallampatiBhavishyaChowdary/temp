@@ -1,0 +1,37 @@
+import { NgModule } from '@angular/core';
+import { RouterModule, Routes } from '@angular/router';
+import { LoginComponent } from './login/login.component';
+import { RegistrationComponent } from './registration/registration.component';
+
+import { AppComponent } from './app.component';
+import { DashbaordComponent } from './dashbaord/dashbaord.component';
+
+import { CategoryComponent } from './category/category.component';
+import { AddCarComponent } from './add-car/add-car.component';
+import { CarsComponent } from './cars/cars.component';
+import { GetBookingsComponent } from './get-bookings/get-bookings.component';
+import { BookingReportComponent } from './booking-report/booking-report.component';
+import { PaymentReportComponent } from './payment-report/payment-report.component';
+
+const routes: Routes = [
+  { path: '', redirectTo: 'login', pathMatch: 'full' },
+
+  { path: 'login', component: LoginComponent },
+  { path: 'register', component: RegistrationComponent },
+
+  { path: 'dashboard', component: DashbaordComponent },
+
+  { path: 'category', component: CategoryComponent },
+  { path: 'add-car', component: AddCarComponent },
+  { path: 'cars', component: CarsComponent },
+
+  { path: 'bookings', component: GetBookingsComponent },
+  { path: 'booking-report', component: BookingReportComponent },
+  { path: 'payment-report', component: PaymentReportComponent },
+];
+
+@NgModule({
+  imports: [RouterModule.forRoot(routes)],
+  exports: [RouterModule],
+})
+export class AppRoutingModule {}

@@ -1,0 +1,62 @@
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark px-3">
+  <a class="navbar-brand" routerLink="/dashboard">Car Rental System</a>
+
+  <div class="collapse navbar-collapse">
+    
+    <!-- LEFT MENU: Visible only when logged in -->
+    <ul class="navbar-nav mr-auto" *ngIf="IsLoggin">
+
+      <!-- ADMIN MENU -->
+      <ng-container *ngIf="roleName === 'ADMINISTRATOR'">
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/category">Manage Categories</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/booking-report">Booking Report</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/payment-report">Payment Report</a>
+        </li>
+      </ng-container>
+
+      <!-- AGENT MENU -->
+      <ng-container *ngIf="roleName === 'AGENT'">
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/add-car">Add Car</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/cars">Car List</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/bookings">Bookings</a>
+        </li>
+      </ng-container>
+
+      <!-- CUSTOMER MENU -->
+      <ng-container *ngIf="roleName === 'CUSTOMER'">
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/cars">Available Cars</a>
+        </li>
+      </ng-container>
+
+    </ul>
+
+    <!-- RIGHT SIDE: Logout button -->
+    <ul class="navbar-nav ml-auto" *ngIf="IsLoggin">
+      <li class="nav-item">
+        <button class="btn btn-outline-light" (click)="logout()">Logout</button>
+      </li>
+    </ul>
+
+  </div>
+</nav>
+
+
+<!-- MAIN CONTENT-->
+<div class="container mt-4">
+  <router-outlet></router-outlet>
+</div>

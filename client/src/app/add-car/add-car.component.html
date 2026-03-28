@@ -1,0 +1,52 @@
+<div class="container mt-4">
+  <h2>Add New Car</h2>
+
+  <form [formGroup]="carForm" (ngSubmit)="submit()">
+
+    <div class="form-group">
+      <label>Make</label>
+      <input type="text" class="form-control" formControlName="make">
+    </div>
+
+    <div class="form-group mt-2">
+      <label>Model</label>
+      <input type="text" class="form-control" formControlName="model">
+    </div>
+
+    <div class="form-group mt-2">
+      <label>Manufacture Year</label>
+      <input type="text" class="form-control" formControlName="manufactureYear">
+    </div>
+
+    <div class="form-group mt-2">
+      <label>Registration Number</label>
+      <input type="text" class="form-control" formControlName="registrationNumber">
+    </div>
+
+    <div class="form-group mt-2">
+      <label>Status</label>
+      <select class="form-control" formControlName="status">
+        <option value="available">Available</option>
+        <option value="booked">Booked</option>
+      </select>
+    </div>
+
+    <div class="form-group mt-2">
+      <label>Rental Rate Per Day</label>
+      <input type="number" class="form-control" formControlName="rentalRatePerDay">
+    </div>
+
+    <div class="form-group mt-2">
+      <label>Category</label>
+      <select class="form-control" formControlName="categoryId">
+        <option value="">-- Select --</option>
+        <option *ngFor="let c of categories" [value]="c.id">{{ c.name }}</option>
+      </select>
+    </div>
+
+    <button class="btn btn-primary mt-3" type="submit" [disabled]="carForm.invalid">
+      Add Car
+    </button>
+
+  </form>
+</div>
